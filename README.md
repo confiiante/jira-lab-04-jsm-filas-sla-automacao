@@ -43,7 +43,7 @@ A automação permite executar ações automaticamente quando determinadas condi
 
 Os prints abaixo demonstram as configurações realizadas e os testes dos recursos utilizados durante o exercício.
 
-<!-- Salve os prints na pasta /img e adicione as referências abaixo. -->
+<!-- Salve os prints na pasta /prints e adicione as referências abaixo. -->
 
 ### 1. Prioridades dos tickets
 
@@ -53,7 +53,7 @@ Os prints abaixo demonstram as configurações realizadas e os testes dos recurs
 
 ![Configuração dos SLAs](prints/SLA.png)
 
-### 3. Fila de alta prioridade com JQL (project = HDTP AND resolution = Unresolved AND priority in (Highest, High) ORDER BY created ASC)
+### 3. Fila de alta prioridade com JQL (project = GDT AND resolution = Unresolved AND priority in (Highest, High) ORDER BY created ASC)
 
 ![Fila de alta prioridade](prints/Prioridade.png)
 
