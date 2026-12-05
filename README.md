@@ -82,5 +82,7 @@ Os prints abaixo demonstram as configurações realizadas e os testes dos recurs
 ## Limpeza e gerenciamento de recursos
 
 O laboratório foi realizado utilizando o plano **Atlassian Free**, respeitando os limites de utilização disponíveis.
+
 Não realize upgrade nem aceite períodos de avaliação (trial) de planos pagos.
+
 Como medida de controle, a regra de automação pode ser desativada em **Automação > interruptor da regra**, evitando execuções desnecessárias e preservando a cota disponível no plano Free.
