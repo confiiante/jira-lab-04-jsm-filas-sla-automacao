@@ -53,7 +53,7 @@ Os prints abaixo demonstram as configurações realizadas e os testes dos recurs
 
 ![Configuração dos SLAs](prints/SLA.png)
 
-### 3. Fila de alta prioridade com JQL
+### 3. Fila de alta prioridade com JQL (project = HDTP AND resolution = Unresolved AND priority in (Highest, High) ORDER BY created ASC)
 
 ![Fila de alta prioridade](prints/Prioridade.png)
 
